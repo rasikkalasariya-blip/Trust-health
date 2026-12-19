@@ -1,0 +1,9 @@
+{
+  "name": "health-trust-static-site",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "start": "node scripts/server.mjs"
+  }
+}

@@ -1,0 +1,935 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home — DocuVerse Health Trust</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'rating-amber': '#F59E0B',
+        'hero-sky': '#7FAFD4',
+        'light-primary': '#00613A',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0D7C4D',
+        'light-on-primary-container': '#B7FFD0',
+        'light-secondary': '#436650',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#C5ECD0',
+        'light-on-secondary-container': '#496C56',
+        'light-tertiary': '#8D383B',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#AC4F52',
+        'light-on-tertiary-container': '#FFEAE9',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F6FBF4',
+        'light-on-background': '#181D19',
+        'light-surface': '#F6FBF4',
+        'light-surface-dim': '#D6DBD5',
+        'light-surface-bright': '#F6FBF4',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F0F5EE',
+        'light-surface-container': '#EAEFE8',
+        'light-surface-container-high': '#E5EAE3',
+        'light-surface-container-highest': '#DFE4DD',
+        'light-on-surface': '#181D19',
+        'light-surface-variant': '#DAE6DA',
+        'light-on-surface-variant': '#3E4941',
+        'light-outline': '#6E7A71',
+        'light-outline-variant': '#BECABF',
+        'light-inverse-surface': '#2C322D',
+        'light-inverse-on-surface': '#EDF2EB',
+        'light-inverse-primary': '#7ADAA2',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#7ADAA2',
+        'dark-on-primary': '#003920',
+        'dark-primary-container': '#0D7C4D',
+        'dark-on-primary-container': '#B7FFD0',
+        'dark-secondary': '#AACFB5',
+        'dark-on-secondary': '#153724',
+        'dark-secondary-container': '#2C4E39',
+        'dark-on-secondary-container': '#99BEA4',
+        'dark-tertiary': '#FFB3B3',
+        'dark-on-tertiary': '#5E141B',
+        'dark-tertiary-container': '#AC4F52',
+        'dark-on-tertiary-container': '#FFEAE9',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0F1511',
+        'dark-on-background': '#DFE4DD',
+        'dark-surface': '#0F1511',
+        'dark-surface-dim': '#0F1511',
+        'dark-surface-bright': '#353A36',
+        'dark-surface-container-lowest': '#0A0F0C',
+        'dark-surface-container-low': '#181D19',
+        'dark-surface-container': '#1C211D',
+        'dark-surface-container-high': '#262B27',
+        'dark-surface-container-highest': '#313632',
+        'dark-on-surface': '#DFE4DD',
+        'dark-surface-variant': '#3E4941',
+        'dark-on-surface-variant': '#BECABF',
+        'dark-outline': '#88948A',
+        'dark-outline-variant': '#3E4941',
+        'dark-inverse-surface': '#DFE4DD',
+        'dark-inverse-on-surface': '#2C322D',
+        'dark-inverse-primary': '#006D42',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'section-lg': '96px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Alata"', 'sans-serif'],
+        'headline': ['"Alata"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '70px', letterSpacing: '-1px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-md': ['48px', { lineHeight: '54px', letterSpacing: '-0.75px', fontWeight: '400' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Alata&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col bg-light-surface" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Shared Header -->
+    <header class="sticky top-0 z-30 bg-light-surface/95 backdrop-blur-md border-b border-light-outline-variant/60">
+      <div class="max-w-7xl mx-auto px-page-margin py-gutter-md flex items-center justify-between gap-gutter-lg">
+        <a href="#home" class="flex items-center gap-gutter-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary rounded-md">
+          <span class="w-9 h-9 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">medical_services</span>
+          </span>
+          <span data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">DocuVerse</span>
+        </a>
+
+        <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-gutter-xl">
+          <a href="#home" aria-current="page" data-design-text-token="label-lg" class="font-label text-label-lg text-light-primary">Home</a>
+          <a href="#find-doctors" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Find Doctors</a>
+          <a href="/health-overview/" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Health Overview</a>
+          <a href="/emergency/" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Emergency</a>
+          <a href="/ai-assistant/" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">AI Assistant</a>
+          <a href="/about/" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">About</a>
+        </nav>
+
+        <div class="hidden lg:flex items-center gap-gutter-sm">
+          <!-- COMPONENT: button-primary -->
+          <a href="/book-appointment/" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center rounded-full bg-light-primary text-light-on-primary px-gutter-lg py-2.5 text-label-lg font-label transition-all duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2 active:scale-95">
+            <span data-design-text-token="label-lg">Book Appointment</span>
+          </a>
+        </div>
+              <div class="flex lg:hidden items-center gap-gutter-xs">
+          <a href="/book-appointment/" class="inline-flex items-center justify-center rounded-full bg-light-primary text-light-on-primary px-gutter-md py-1.5 text-label-md font-label">Book Now</a>
+          <button id="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface">
+            <span id="menu-icon" class="material-symbols-outlined text-title-md" aria-hidden="true">menu</span>
+          </button>
+        </div></div>      <nav id="mobile-drawer" hidden aria-label="Mobile navigation" class="lg:hidden px-gutter-md pb-gutter-md pt-gutter-xs border-t border-light-outline-variant/50 flex flex-col gap-gutter-xs bg-light-surface">
+        <a href="/" class="font-label text-label-lg text-light-on-surface-variant py-1.5">Home</a>
+        <a href="/find-doctors/" class="font-label text-label-lg text-light-on-surface-variant py-1.5">Find Doctors</a>
+        <a href="/health-overview/" class="font-label text-label-lg text-light-on-surface-variant py-1.5">Health Overview</a>
+        <a href="/emergency/" class="font-label text-label-lg text-light-on-surface-variant py-1.5">Emergency</a>
+        <a href="/ai-assistant/" class="font-label text-label-lg text-light-on-surface-variant py-1.5">AI Assistant</a>
+        <a href="/about/" class="font-label text-label-lg text-light-on-surface-variant py-1.5">About</a>
+      </nav>    </header>
+
+    <main id="home" class="flex-1">
+      <!-- Conversion-Focused Editorial Hero -->
+      <section class="max-w-7xl mx-auto px-page-margin pt-gutter-lg">
+        <div class="relative rounded-xl overflow-hidden bg-hero-sky min-h-96 flex items-end">
+          <img src="images/image_1.png" alt="Three smiling DocuVerse physicians in white coats inside a sunlit medical clinic" class="absolute inset-0 w-full h-full object-cover object-top">
+          <div class="absolute inset-0 bg-gradient-to-r from-light-inverse-surface/90 via-light-inverse-surface/65 to-light-inverse-surface/15"></div>
+
+          <div class="relative z-10 w-full p-gutter-xl md:p-12 flex flex-col lg:flex-row lg:items-end justify-between gap-gutter-xl">
+            <div class="max-w-xl flex flex-col gap-gutter-md">
+              <div class="inline-flex items-center gap-gutter-xs self-start rounded-full bg-light-surface-container-lowest/90 px-gutter-md py-1 text-label-md font-label text-light-on-surface">
+                <span class="material-symbols-outlined text-body-md text-rating-amber" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                <span data-design-text-token="label-md" class="tabular-nums">4.9 Patient Rating · 250+ Branches</span>
+              </div>
+
+              <h1 data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-light-on-primary text-balance">
+                HEALTHTRUST
+              </h1>
+
+              <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-inverse-on-surface text-pretty">
+                Trusted Medical Experts Team. Book same-day clinic visits or 24/7 video consultations with board-certified specialists in under 60 seconds.
+              </p>
+
+              <div class="flex flex-wrap items-center gap-gutter-sm pt-gutter-xs">
+                <!-- COMPONENT: button-with-icon -->
+                <a href="#find-doctors" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm rounded-full bg-light-primary text-light-on-primary px-gutter-lg py-2.5 text-label-lg font-label transition-all duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-on-primary active:scale-95">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">calendar_month</span>
+                  <span data-design-text-token="label-lg">Schedule Meeting</span>
+                </a>
+                <a href="/emergency/" class="inline-flex items-center justify-center gap-gutter-sm rounded-full bg-light-surface-container-lowest/90 text-light-on-surface px-gutter-lg py-2.5 text-label-lg font-label transition-all duration-state-change ease-state-change hover:bg-light-surface-container-lowest focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-on-primary">
+                  <span class="material-symbols-outlined text-title-lg text-light-error" aria-hidden="true">emergency</span>
+                  <span data-design-text-token="label-lg">24/7 Urgent Care</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Above-the-Fold Quick-Booking Bar -->
+        <div id="quick-book" class="mt-gutter-lg rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg shadow-sm">
+          <div class="grid grid-cols-1 md:grid-cols-4 gap-gutter-md items-end">
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Specialty</span>
+              <select id="quick-specialty" class="w-full rounded-full bg-light-surface-container-low border border-light-outline-variant px-gutter-md py-2.5 text-body-md text-light-on-surface focus:border-light-primary focus:outline-none focus:ring-2 focus:ring-light-primary/20">
+                <option value="all">All Specialties</option>
+                <option value="Cardiologist">Cardiologist</option>
+                <option value="Neurologist">Neurologist</option>
+                <option value="Orthopedic">Orthopedic</option>
+                <option value="ENT Specialist">ENT Specialist</option>
+                <option value="General Physician">General Physician</option>
+              </select>
+            </label>
+
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Visit Type</span>
+              <select class="w-full rounded-full bg-light-surface-container-low border border-light-outline-variant px-gutter-md py-2.5 text-body-md text-light-on-surface focus:border-light-primary focus:outline-none focus:ring-2 focus:ring-light-primary/20">
+                <option>In-Person Clinic</option>
+                <option>24/7 Video Consult</option>
+              </select>
+            </label>
+
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Preferred Window</span>
+              <select class="w-full rounded-full bg-light-surface-container-low border border-light-outline-variant px-gutter-md py-2.5 text-body-md text-light-on-surface focus:border-light-primary focus:outline-none focus:ring-2 focus:ring-light-primary/20">
+                <option>Earliest Available (Today)</option>
+                <option>Tomorrow Morning</option>
+                <option>This Week</option>
+              </select>
+            </label>
+
+            <button id="quick-find-btn" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm rounded-full bg-light-primary text-light-on-primary px-gutter-lg py-2.5 text-label-lg font-label transition-all duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary active:scale-95">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">search</span>
+              <span data-design-text-token="label-lg">Find Available Slot</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Specialist Directory -->
+      <section id="find-doctors" class="max-w-7xl mx-auto px-page-margin py-section">
+        <div class="flex flex-col items-center text-center gap-gutter-xs mb-gutter-xl">
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance">
+            Your Trusted Medical Team
+          </h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant max-w-2xl text-pretty">
+            Dedicated board-certified specialists delivering personalized, evidence-based healthcare with transparent next-available slots.
+          </p>
+        </div>
+
+        <!-- Filter Bar & Search -->
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-gutter-md mb-gutter-xl">
+          <div class="flex flex-wrap items-center gap-gutter-sm" role="group" aria-label="Doctors category filter">
+            <!-- COMPONENT: chip-filter-selected -->
+            <button data-component-id="chip-filter-selected" data-component-type="chip" data-component-variant="filter" type="button" aria-pressed="true" data-specialty="all" class="doc-filter inline-flex items-center justify-center rounded-full bg-light-primary text-light-on-primary px-gutter-md py-1.5 text-label-md font-label transition-all duration-state-change ease-state-change">
+              <span data-design-text-token="label-md">All Doctors</span>
+            </button>
+            <!-- COMPONENT: chip-action -->
+            <button data-component-id="chip-action" data-component-type="chip" data-component-variant="action" type="button" aria-pressed="false" data-specialty="Cardiologist" class="doc-filter inline-flex items-center justify-center rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant px-gutter-md py-1.5 text-label-md font-label transition-all duration-state-change ease-state-change hover:bg-light-surface-container">
+              <span data-design-text-token="label-md">Cardiologist</span>
+            </button>
+            <button data-component-id="chip-action" data-component-type="chip" data-component-variant="action" type="button" aria-pressed="false" data-specialty="Neurologist" class="doc-filter inline-flex items-center justify-center rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant px-gutter-md py-1.5 text-label-md font-label transition-all duration-state-change ease-state-change hover:bg-light-surface-container">
+              <span data-design-text-token="label-md">Neurologist</span>
+            </button>
+            <button data-component-id="chip-action" data-component-type="chip" data-component-variant="action" type="button" aria-pressed="false" data-specialty="Orthopedic" class="doc-filter inline-flex items-center justify-center rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant px-gutter-md py-1.5 text-label-md font-label transition-all duration-state-change ease-state-change hover:bg-light-surface-container">
+              <span data-design-text-token="label-md">Orthopedic</span>
+            </button>
+            <button data-component-id="chip-action" data-component-type="chip" data-component-variant="action" type="button" aria-pressed="false" data-specialty="ENT Specialist" class="doc-filter inline-flex items-center justify-center rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant px-gutter-md py-1.5 text-label-md font-label transition-all duration-state-change ease-state-change hover:bg-light-surface-container">
+              <span data-design-text-token="label-md">ENT Specialist</span>
+            </button>
+            <button data-component-id="chip-action" data-component-type="chip" data-component-variant="action" type="button" aria-pressed="false" data-specialty="General Physician" class="doc-filter inline-flex items-center justify-center rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant px-gutter-md py-1.5 text-label-md font-label transition-all duration-state-change ease-state-change hover:bg-light-surface-container">
+              <span data-design-text-token="label-md">General Physician</span>
+            </button>
+          </div>
+
+          <div class="relative w-full lg:w-72">
+            <label for="doctor-search" class="sr-only">Search Doctors</label>
+            <span class="material-symbols-outlined text-title-lg text-light-on-surface-variant absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" aria-hidden="true">search</span>
+            <input id="doctor-search" type="search" placeholder="Search Doctors..." class="w-full rounded-full bg-light-surface-container-lowest border border-light-outline-variant pl-10 pr-gutter-md py-2 text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:outline-none focus:ring-2 focus:ring-light-primary/20">
+          </div>
+        </div>
+
+        <!-- 6-Card Curated Specialist Grid -->
+        <div id="doctors-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+          <!-- Doctor 1 -->
+          <article data-specialty="Cardiologist" data-name="Dr. Omar Karim Cardiologist" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="doc-card h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md shadow-sm flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-md">
+              <header class="flex items-start justify-between gap-gutter-sm">
+                <div>
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Dr. Omar Karim</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Cardiologist</p>
+                </div>
+                <span class="inline-flex items-center gap-1 rounded-full bg-light-surface-container-low border border-light-outline-variant px-2 py-0.5 text-label-sm font-label text-light-on-surface tabular-nums">
+                  <span class="material-symbols-outlined text-body-md text-rating-amber" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span data-design-text-token="label-sm">4.9</span>
+                </span>
+              </header>
+              <img src="images/image_2.png" alt="Portrait of Dr. Omar Karim, Cardiologist" class="w-full h-52 object-cover object-top rounded-md bg-light-surface-container">
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Next Slot</span>
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums">Today, 2:30 PM</span>
+                </div>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-pretty">
+                  14 years specializing in preventive cardiology, hypertension care, and non-invasive diagnostics.
+                </p>
+              </div>
+            </div>
+            <footer class="grid grid-cols-2 gap-gutter-sm pt-gutter-xs">
+              <button type="button" class="inline-flex items-center justify-center rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant px-gutter-md py-2 text-label-md font-label hover:bg-light-surface-container-low transition-colors duration-state-change">
+                <span data-design-text-token="label-md">View Details</span>
+              </button>
+              <button type="button" class="inline-flex items-center justify-center rounded-full bg-light-primary text-light-on-primary px-gutter-md py-2 text-label-md font-label hover:bg-light-primary-container transition-colors duration-state-change">
+                <span data-design-text-token="label-md">Book Appointment</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Doctor 2 -->
+          <article data-specialty="Cardiologist" data-name="Dr. Amira Siddiqua Cardiologist" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="doc-card h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md shadow-sm flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-md">
+              <header class="flex items-start justify-between gap-gutter-sm">
+                <div>
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Dr. Amira Siddiqua</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Cardiologist</p>
+                </div>
+                <span class="inline-flex items-center gap-1 rounded-full bg-light-surface-container-low border border-light-outline-variant px-2 py-0.5 text-label-sm font-label text-light-on-surface tabular-nums">
+                  <span class="material-symbols-outlined text-body-md text-rating-amber" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span data-design-text-token="label-sm">4.9</span>
+                </span>
+              </header>
+              <img src="images/image_3.png" alt="Portrait of Dr. Amira Siddiqua, Cardiologist" class="w-full h-52 object-cover object-top rounded-md bg-light-surface-container">
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Next Slot</span>
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums">Thu, 10:30 AM</span>
+                </div>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-pretty">
+                  Fellowship-trained specialist in women&#39;s heart health, echocardiography, and long-term recovery plans.
+                </p>
+              </div>
+            </div>
+            <footer class="grid grid-cols-2 gap-gutter-sm pt-gutter-xs">
+              <button type="button" class="inline-flex items-center justify-center rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant px-gutter-md py-2 text-label-md font-label hover:bg-light-surface-container-low transition-colors duration-state-change">
+                <span data-design-text-token="label-md">View Details</span>
+              </button>
+              <button type="button" class="inline-flex items-center justify-center rounded-full bg-light-primary text-light-on-primary px-gutter-md py-2 text-label-md font-label hover:bg-light-primary-container transition-colors duration-state-change">
+                <span data-design-text-token="label-md">Book Appointment</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Doctor 3 -->
+          <article data-specialty="Neurologist" data-name="Dr. Esther Howard Neurologist" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="doc-card h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md shadow-sm flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-md">
+              <header class="flex items-start justify-between gap-gutter-sm">
+                <div>
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Dr. Esther Howard</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Neurologist</p>
+                </div>
+                <span class="inline-flex items-center gap-1 rounded-full bg-light-surface-container-low border border-light-outline-variant px-2 py-0.5 text-label-sm font-label text-light-on-surface tabular-nums">
+                  <span class="material-symbols-outlined text-body-md text-rating-amber" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span data-design-text-token="label-sm">4.8</span>
+                </span>
+              </header>
+              <img src="images/image_4.png" alt="Portrait of Dr. Esther Howard, Neurologist" class="w-full h-52 object-cover object-top rounded-md bg-light-surface-container">
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Next Slot</span>
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums">Tomorrow, 2:15 PM</span>
+                </div>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-pretty">
+                  Focused on migraine management, sleep neurology, and targeted nerve diagnostics for adults.
+                </p>
+              </div>
+            </div>
+            <footer class="grid grid-cols-2 gap-gutter-sm pt-gutter-xs">
+              <button type="button" class="inline-flex items-center justify-center rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant px-gutter-md py-2 text-label-md font-label hover:bg-light-surface-container-low transition-colors duration-state-change">
+                <span data-design-text-token="label-md">View Details</span>
+              </button>
+              <button type="button" class="inline-flex items-center justify-center rounded-full bg-light-primary text-light-on-primary px-gutter-md py-2 text-label-md font-label hover:bg-light-primary-container transition-colors duration-state-change">
+                <span data-design-text-token="label-md">Book Appointment</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Doctor 4 -->
+          <article data-specialty="ENT Specialist" data-name="Dr. Sara Noor ENT Specialist" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="doc-card h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md shadow-sm flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-md">
+              <header class="flex items-start justify-between gap-gutter-sm">
+                <div>
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Dr. Sara Noor</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">ENT Specialist</p>
+                </div>
+                <span class="inline-flex items-center gap-1 rounded-full bg-light-surface-container-low border border-light-outline-variant px-2 py-0.5 text-label-sm font-label text-light-on-surface tabular-nums">
+                  <span class="material-symbols-outlined text-body-md text-rating-amber" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span data-design-text-token="label-sm">4.9</span>
+                </span>
+              </header>
+              <img src="images/image_5.png" alt="Portrait of Dr. Sara Noor, ENT Specialist" class="w-full h-52 object-cover object-top rounded-md bg-light-surface-container">
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Next Slot</span>
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums">Today, 4:00 PM</span>
+                </div>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-pretty">
+                  Treating chronic sinusitis, pediatric ear care, and voice disorders with minimally invasive techniques.
+                </p>
+              </div>
+            </div>
+            <footer class="grid grid-cols-2 gap-gutter-sm pt-gutter-xs">
+              <button type="button" class="inline-flex items-center justify-center rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant px-gutter-md py-2 text-label-md font-label hover:bg-light-surface-container-low transition-colors duration-state-change">
+                <span data-design-text-token="label-md">View Details</span>
+              </button>
+              <button type="button" class="inline-flex items-center justify-center rounded-full bg-light-primary text-light-on-primary px-gutter-md py-2 text-label-md font-label hover:bg-light-primary-container transition-colors duration-state-change">
+                <span data-design-text-token="label-md">Book Appointment</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Doctor 5 -->
+          <article data-specialty="Orthopedic" data-name="Dr. Jacob Jones Orthopedic" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="doc-card h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md shadow-sm flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-md">
+              <header class="flex items-start justify-between gap-gutter-sm">
+                <div>
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Dr. Jacob Jones</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Orthopedic</p>
+                </div>
+                <span class="inline-flex items-center gap-1 rounded-full bg-light-surface-container-low border border-light-outline-variant px-2 py-0.5 text-label-sm font-label text-light-on-surface tabular-nums">
+                  <span class="material-symbols-outlined text-body-md text-rating-amber" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span data-design-text-token="label-sm">4.8</span>
+                </span>
+              </header>
+              <img src="images/image_6.png" alt="Portrait of Dr. Jacob Jones, Orthopedic Surgeon" class="w-full h-52 object-cover object-top rounded-md bg-light-surface-container">
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Next Slot</span>
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums">Tomorrow, 9:15 AM</span>
+                </div>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-pretty">
+                  Sports injury rehabilitation, arthroscopic knee care, and joint mobility preservation.
+                </p>
+              </div>
+            </div>
+            <footer class="grid grid-cols-2 gap-gutter-sm pt-gutter-xs">
+              <button type="button" class="inline-flex items-center justify-center rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant px-gutter-md py-2 text-label-md font-label hover:bg-light-surface-container-low transition-colors duration-state-change">
+                <span data-design-text-token="label-md">View Details</span>
+              </button>
+              <button type="button" class="inline-flex items-center justify-center rounded-full bg-light-primary text-light-on-primary px-gutter-md py-2 text-label-md font-label hover:bg-light-primary-container transition-colors duration-state-change">
+                <span data-design-text-token="label-md">Book Appointment</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Doctor 6 -->
+          <article data-specialty="General Physician" data-name="Dr. Eleanor Pena General Physician" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="doc-card h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md shadow-sm flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-md">
+              <header class="flex items-start justify-between gap-gutter-sm">
+                <div>
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Dr. Eleanor Pena</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">General Physician</p>
+                </div>
+                <span class="inline-flex items-center gap-1 rounded-full bg-light-surface-container-low border border-light-outline-variant px-2 py-0.5 text-label-sm font-label text-light-on-surface tabular-nums">
+                  <span class="material-symbols-outlined text-body-md text-rating-amber" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span data-design-text-token="label-sm">5.0</span>
+                </span>
+              </header>
+              <img src="images/image_7.png" alt="Portrait of Dr. Eleanor Pena, General Physician" class="w-full h-52 object-cover object-top rounded-md bg-light-surface-container">
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Next Slot</span>
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums">Today, 11:45 AM</span>
+                </div>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-pretty">
+                  22 years in family primary care, annual wellness checkups, and coordinated chronic care plans.
+                </p>
+              </div>
+            </div>
+            <footer class="grid grid-cols-2 gap-gutter-sm pt-gutter-xs">
+              <button type="button" class="inline-flex items-center justify-center rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant px-gutter-md py-2 text-label-md font-label hover:bg-light-surface-container-low transition-colors duration-state-change">
+                <span data-design-text-token="label-md">View Details</span>
+              </button>
+              <button type="button" class="inline-flex items-center justify-center rounded-full bg-light-primary text-light-on-primary px-gutter-md py-2 text-label-md font-label hover:bg-light-primary-container transition-colors duration-state-change">
+                <span data-design-text-token="label-md">Book Appointment</span>
+              </button>
+            </footer>
+          </article>
+        </div>
+
+        <div id="no-doctors-empty" hidden class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-xl text-center flex flex-col items-center gap-gutter-md">
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant">No specialists match that filter right now.</p>
+          <button id="reset-filters-btn" type="button" class="inline-flex items-center justify-center rounded-full bg-light-primary text-light-on-primary px-gutter-lg py-2 text-label-md font-label">
+            <span data-design-text-token="label-md">Show All Doctors</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Creative Feature & Interactive Booking Preview Band -->
+      <section class="bg-light-secondary-container/45 py-section">
+        <div class="max-w-7xl mx-auto px-page-margin">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+            <div class="lg:col-span-6 flex flex-col gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-xs">
+                <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance">
+                  Key Features That Make Our App Stand Out
+                </h2>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                  Wellness in your pocket—manage bookings, video visits, and encrypted medical records from one unified care hub.
+                </p>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md items-stretch">
+                <!-- COMPONENT: card-elevated -->
+                <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
+                  <span class="w-10 h-10 rounded-full bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center">
+                    <span class="material-symbols-outlined text-title-lg" aria-hidden="true">person_search</span>
+                  </span>
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Smart Doctor Search</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-pretty">Filter specialists by real-time availability, clinic branch, and patient ratings.</p>
+                </article>
+
+                <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
+                  <span class="w-10 h-10 rounded-full bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center">
+                    <span class="material-symbols-outlined text-title-lg" aria-hidden="true">event_available</span>
+                  </span>
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Instant Appointments</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-pretty">Confirm in-person or video slots immediately with zero phone hold times.</p>
+                </article>
+
+                <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
+                  <span class="w-10 h-10 rounded-full bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center">
+                    <span class="material-symbols-outlined text-title-lg" aria-hidden="true">video_call</span>
+                  </span>
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">24/7 Virtual Care</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-pretty">Connect securely via HD video or chat with on-call doctors anytime.</p>
+                </article>
+
+                <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
+                  <span class="w-10 h-10 rounded-full bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center">
+                    <span class="material-symbols-outlined text-title-lg" aria-hidden="true">folder_shared</span>
+                  </span>
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Digital Health Records</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-pretty">Access lab results, prescriptions, and visit summaries from any device.</p>
+                </article>
+              </div>
+            </div>
+
+            <!-- Interactive Live Booking Preview Card -->
+            <div class="lg:col-span-6 flex justify-center">
+              <div class="w-full max-w-md rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-xl shadow-sm flex flex-col gap-gutter-lg">
+                <header class="flex items-center justify-between gap-gutter-md pb-gutter-md border-b border-light-outline-variant">
+                  <div class="flex items-center gap-gutter-md">
+                    <img src="images/image_7.png" alt="Dr. Ching Ming Yang" class="w-14 h-14 rounded-full object-cover object-top bg-light-surface-container">
+                    <div>
+                      <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Dr. Ching Ming Yang</h3>
+                      <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">300 Pasteur Dr · $92 Per Session</p>
+                    </div>
+                  </div>
+                  <span data-design-text-token="label-md" class="font-label text-label-md rounded-full bg-light-secondary-container text-light-on-secondary-container px-gutter-sm py-gutter-xs">Available</span>
+                </header>
+
+                <div class="flex flex-col gap-gutter-sm">
+                  <p data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Select Appointment Time</p>
+                  <div class="grid grid-cols-2 gap-gutter-sm">
+                    <button type="button" class="slot-btn rounded-full bg-light-surface-container-low border border-light-outline-variant px-gutter-md py-2 font-mono text-mono-md text-light-on-surface hover:border-light-primary transition-colors duration-state-change tabular-nums">09:30 AM</button>
+                    <button type="button" class="slot-btn rounded-full bg-light-primary text-light-on-primary px-gutter-md py-2 font-mono text-mono-md transition-colors duration-state-change tabular-nums">10:30 AM</button>
+                    <button type="button" class="slot-btn rounded-full bg-light-surface-container-low border border-light-outline-variant px-gutter-md py-2 font-mono text-mono-md text-light-on-surface hover:border-light-primary transition-colors duration-state-change tabular-nums">11:15 AM</button>
+                    <button type="button" class="slot-btn rounded-full bg-light-surface-container-low border border-light-outline-variant px-gutter-md py-2 font-mono text-mono-md text-light-on-surface hover:border-light-primary transition-colors duration-state-change tabular-nums">02:00 PM</button>
+                  </div>
+                </div>
+
+                <button id="confirm-slot-btn" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm rounded-full bg-light-primary text-light-on-primary px-gutter-lg py-3 text-label-lg font-label hover:bg-light-primary-container transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Confirm 10:30 AM Visit</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Patient Testimonials & Network Stats -->
+      <section id="about" class="max-w-7xl mx-auto px-page-margin py-section">
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-gutter-lg mb-section">
+          <div class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg text-center">
+            <p data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-primary tabular-nums">250+</p>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Medical Branches</p>
+          </div>
+          <div class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg text-center">
+            <p data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-primary tabular-nums">180+</p>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Board-Certified Doctors</p>
+          </div>
+          <div class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg text-center">
+            <p data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-primary tabular-nums">98%</p>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Same-Day Booking</p>
+          </div>
+          <div class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg text-center">
+            <p data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-primary tabular-nums">24/7</p>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Virtual Nurse Triage</p>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+          <article class="h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary">Cardiology Visit</span>
+                <span class="inline-flex items-center gap-0.5 text-rating-amber" aria-label="5 out of 5 stars">
+                  <span class="material-symbols-outlined text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                  <span class="material-symbols-outlined text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                  <span class="material-symbols-outlined text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                  <span class="material-symbols-outlined text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                  <span class="material-symbols-outlined text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                </span>
+              </div>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface text-pretty">
+                &#34;Booking my follow-up took less than a minute. Dr. Karim reviewed my chart beforehand so we focused right away on my recovery.&#34;
+              </p>
+            </div>
+            <div>
+              <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Jenny Wilson</p>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Manhattan Medical Center</p>
+            </div>
+          </article>
+
+          <article class="h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary">Telehealth Consult</span>
+                <span class="inline-flex items-center gap-0.5 text-rating-amber" aria-label="5 out of 5 stars">
+                  <span class="material-symbols-outlined text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                  <span class="material-symbols-outlined text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                  <span class="material-symbols-outlined text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                  <span class="material-symbols-outlined text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                  <span class="material-symbols-outlined text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                </span>
+              </div>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface text-pretty">
+                &#34;The AI Assistant helped me organize my migraine notes before my video call with Dr. Howard. Best clinic experience I have had.&#34;
+              </p>
+            </div>
+            <div>
+              <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Michiko Miller</p>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Midtown Rapid Care Hub</p>
+            </div>
+          </article>
+
+          <article class="h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary">Orthopedic Care</span>
+                <span class="inline-flex items-center gap-0.5 text-rating-amber" aria-label="5 out of 5 stars">
+                  <span class="material-symbols-outlined text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                  <span class="material-symbols-outlined text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                  <span class="material-symbols-outlined text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                  <span class="material-symbols-outlined text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                  <span class="material-symbols-outlined text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                </span>
+              </div>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface text-pretty">
+                &#34;Zero waiting room stress. Lab reports and physical therapy instructions showed up in my Health Overview the same afternoon.&#34;
+              </p>
+            </div>
+            <div>
+              <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Robert Fox</p>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Brooklyn Heights Clinic</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- High-Converting Contact & Callback Section -->
+      <section class="bg-light-surface-container/70 py-section">
+        <div class="max-w-7xl mx-auto px-page-margin">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+            <div class="lg:col-span-5 flex flex-col gap-gutter-lg">
+              <h2 data-design-text-token="display-md" class="font-display text-display-md-mobile md:text-display-md text-light-on-surface">
+                Contact US
+              </h2>
+              <div class="flex flex-col gap-gutter-xs">
+                <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Manhattan, New York</p>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">300 Pasteur Dr, Suite 400 · Office Hours: Monday – Friday, 11 AM – 2 PM</p>
+              </div>
+              <ul class="flex flex-col gap-gutter-sm">
+                <li class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-title-lg text-light-primary" aria-hidden="true">check_circle</span>
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Major insurance &amp; HSA/FSA accepted</span>
+                </li>
+                <li class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-title-lg text-light-primary" aria-hidden="true">check_circle</span>
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Instant SMS &amp; email appointment confirmation</span>
+                </li>
+                <li class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-title-lg text-light-primary" aria-hidden="true">check_circle</span>
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Callback from a care coordinator within 15 minutes</span>
+                </li>
+              </ul>
+            </div>
+
+            <form id="contact-form" class="lg:col-span-7 rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-xl shadow-sm flex flex-col gap-gutter-md">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                <label class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">First Name (required)</span>
+                  <input type="text" required placeholder="First Name" class="w-full rounded-DEFAULT bg-light-surface-container-low border border-light-outline-variant px-gutter-md py-2.5 text-body-md text-light-on-surface focus:border-light-primary focus:outline-none focus:ring-2 focus:ring-light-primary/20">
+                </label>
+                <label class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Last Name</span>
+                  <input type="text" placeholder="Last Name" class="w-full rounded-DEFAULT bg-light-surface-container-low border border-light-outline-variant px-gutter-md py-2.5 text-body-md text-light-on-surface focus:border-light-primary focus:outline-none focus:ring-2 focus:ring-light-primary/20">
+                </label>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                <label class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Email (required)</span>
+                  <input type="email" required placeholder="you@example.com" class="w-full rounded-DEFAULT bg-light-surface-container-low border border-light-outline-variant px-gutter-md py-2.5 text-body-md text-light-on-surface focus:border-light-primary focus:outline-none focus:ring-2 focus:ring-light-primary/20">
+                </label>
+                <label class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Services</span>
+                  <select class="w-full rounded-DEFAULT bg-light-surface-container-low border border-light-outline-variant px-gutter-md py-2.5 text-body-md text-light-on-surface focus:border-light-primary focus:outline-none focus:ring-2 focus:ring-light-primary/20">
+                    <option>Specialist Consultation</option>
+                    <option>Annual Preventive Checkup</option>
+                    <option>24/7 Virtual Care</option>
+                    <option>Diagnostic Lab Panel</option>
+                  </select>
+                </label>
+              </div>
+
+              <label class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">How can we help?</span>
+                <textarea rows="3" placeholder="Share preferred dates, symptoms, or clinic branch..." class="w-full rounded-DEFAULT bg-light-surface-container-low border border-light-outline-variant px-gutter-md py-2.5 text-body-md text-light-on-surface focus:border-light-primary focus:outline-none focus:ring-2 focus:ring-light-primary/20"></textarea>
+              </label>
+
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md pt-gutter-xs">
+                <button type="submit" class="inline-flex items-center justify-center rounded-full bg-light-primary text-light-on-primary px-gutter-xl py-3 text-label-lg font-label hover:bg-light-primary-container transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Request Callback</span>
+                </button>
+                <span id="contact-status" hidden data-design-text-token="body-sm" class="font-body text-body-sm text-light-primary">
+                  Request received—our care team will reach out within 15 minutes.
+                </span>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Shared Footer -->
+    <footer class="bg-light-inverse-surface text-light-inverse-on-surface">
+      <div class="max-w-7xl mx-auto px-page-margin py-section">
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-gutter-xl pb-gutter-xl border-b border-light-outline/30">
+          <div class="flex flex-col gap-gutter-sm">
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-inverse-on-surface">About Us</h3>
+            <ul class="flex flex-col gap-gutter-xs">
+              <li><a href="#news" data-design-text-token="body-md" class="font-body text-body-md text-light-inverse-on-surface/80 hover:text-light-inverse-on-surface">News</a></li>
+              <li><a href="#investors" data-design-text-token="body-md" class="font-body text-body-md text-light-inverse-on-surface/80 hover:text-light-inverse-on-surface">Investor Relation</a></li>
+              <li><a href="#careers" data-design-text-token="body-md" class="font-body text-body-md text-light-inverse-on-surface/80 hover:text-light-inverse-on-surface">Careers</a></li>
+              <li><a href="#media" data-design-text-token="body-md" class="font-body text-body-md text-light-inverse-on-surface/80 hover:text-light-inverse-on-surface">Media Kit</a></li>
+            </ul>
+          </div>
+          <div class="flex flex-col gap-gutter-sm">
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-inverse-on-surface">Resources</h3>
+            <ul class="flex flex-col gap-gutter-xs">
+              <li><a href="#get-started" data-design-text-token="body-md" class="font-body text-body-md text-light-inverse-on-surface/80 hover:text-light-inverse-on-surface">Get Started</a></li>
+              <li><a href="#learn" data-design-text-token="body-md" class="font-body text-body-md text-light-inverse-on-surface/80 hover:text-light-inverse-on-surface">Learn</a></li>
+              <li><a href="#case-studies" data-design-text-token="body-md" class="font-body text-body-md text-light-inverse-on-surface/80 hover:text-light-inverse-on-surface">Case Studies</a></li>
+            </ul>
+          </div>
+          <div class="flex flex-col gap-gutter-sm">
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-inverse-on-surface">Community</h3>
+            <ul class="flex flex-col gap-gutter-xs">
+              <li><a href="#events" data-design-text-token="body-md" class="font-body text-body-md text-light-inverse-on-surface/80 hover:text-light-inverse-on-surface">Events</a></li>
+              <li><a href="#faq" data-design-text-token="body-md" class="font-body text-body-md text-light-inverse-on-surface/80 hover:text-light-inverse-on-surface">FAQ</a></li>
+              <li><a href="#blog" data-design-text-token="body-md" class="font-body text-body-md text-light-inverse-on-surface/80 hover:text-light-inverse-on-surface">Blog</a></li>
+            </ul>
+          </div>
+          <div class="flex flex-col gap-gutter-sm">
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-inverse-on-surface">Legal</h3>
+            <ul class="flex flex-col gap-gutter-xs">
+              <li><a href="#brand" data-design-text-token="body-md" class="font-body text-body-md text-light-inverse-on-surface/80 hover:text-light-inverse-on-surface">Brand Policy</a></li>
+              <li><a href="#terms" data-design-text-token="body-md" class="font-body text-body-md text-light-inverse-on-surface/80 hover:text-light-inverse-on-surface">Terms of Services</a></li>
+              <li><a href="#privacy" data-design-text-token="body-md" class="font-body text-body-md text-light-inverse-on-surface/80 hover:text-light-inverse-on-surface">Privacy Policy</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="pt-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-md">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="w-8 h-8 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">medical_services</span>
+            </span>
+            <span data-design-text-token="title-md" class="font-title text-title-md text-light-inverse-on-surface">DocuVerse</span>
+          </div>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-inverse-on-surface/80">
+            © 2026 DocuVerse Health Trust. All rights reserved.
+          </p>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      let activeSpecialty = 'all';
+      const filterBtns = document.querySelectorAll('.doc-filter');
+      const cards = document.querySelectorAll('.doc-card');
+      const searchInput = document.getElementById('doctor-search');
+      const emptyBox = document.getElementById('no-doctors-empty');
+      const resetBtn = document.getElementById('reset-filters-btn');
+      const quickSelect = document.getElementById('quick-specialty');
+      const quickFindBtn = document.getElementById('quick-find-btn');
+
+      function applyFilters() {
+        const query = (searchInput.value || '').trim().toLowerCase();
+        let visibleCount = 0;
+        cards.forEach((card) => {
+          const spec = card.getAttribute('data-specialty');
+          const name = (card.getAttribute('data-name') || '').toLowerCase();
+          const matchSpec = activeSpecialty === 'all' || spec === activeSpecialty;
+          const matchQuery = !query || name.includes(query);
+          const show = matchSpec && matchQuery;
+          card.hidden = !show;
+          if (show) visibleCount += 1;
+        });
+        emptyBox.hidden = visibleCount > 0;
+      }
+
+      function setSpecialty(spec) {
+        activeSpecialty = spec;
+        filterBtns.forEach((b) => {
+          const active = b.getAttribute('data-specialty') === spec;
+          b.setAttribute('aria-pressed', active ? 'true' : 'false');
+          b.classList.toggle('bg-light-primary', active);
+          b.classList.toggle('text-light-on-primary', active);
+          b.classList.toggle('bg-light-surface-container-lowest', !active);
+          b.classList.toggle('text-light-on-surface-variant', !active);
+          b.classList.toggle('border', !active);
+          b.classList.toggle('border-light-outline-variant', !active);
+        });
+        applyFilters();
+      }
+
+      filterBtns.forEach((btn) => {
+        btn.addEventListener('click', () => setSpecialty(btn.getAttribute('data-specialty')));
+      });
+
+      searchInput.addEventListener('input', applyFilters);
+      resetBtn.addEventListener('click', () => {
+        searchInput.value = '';
+        setSpecialty('all');
+      });
+
+      quickFindBtn.addEventListener('click', () => {
+        setSpecialty(quickSelect.value);
+        document.getElementById('find-doctors').scrollIntoView({ behavior: 'smooth' });
+      });
+
+      const slotBtns = document.querySelectorAll('.slot-btn');
+      const confirmBtn = document.getElementById('confirm-slot-btn');
+      slotBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          slotBtns.forEach((b) => {
+            const active = b === btn;
+            b.classList.toggle('bg-light-primary', active);
+            b.classList.toggle('text-light-on-primary', active);
+            b.classList.toggle('bg-light-surface-container-low', !active);
+            b.classList.toggle('text-light-on-surface', !active);
+            b.classList.toggle('border', !active);
+            b.classList.toggle('border-light-outline-variant', !active);
+          });
+          confirmBtn.querySelector('span').textContent = 'Confirm ' + btn.textContent.trim() + ' Visit';
+        });
+      });
+
+      const contactForm = document.getElementById('contact-form');
+      const contactStatus = document.getElementById('contact-status');
+      contactForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        contactStatus.hidden = false;
+      });
+    })();
+  </script>
+
+
+  <script src="/mobile-menu.js"></script>
+  <script src="/chatbot.js"></script>
+</body></html>
