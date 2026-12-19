@@ -2,18 +2,18 @@
   if (document.getElementById('health-trust-chatbot')) return;
 
   const knowledge = [
-    { keys: ['appointment', 'book', 'schedule', 'slot'], answer: 'You can request an appointment from the Book Appointment page. Choose a doctor, visit mode, date, and time, then submit the form. <a href="/book-appointment/">Book an appointment</a>.' },
-    { keys: ['doctor', 'specialist', 'physician'], answer: 'The site lists cardiology, neurology, orthopedics, ENT, and general physicians. You can search doctors by name or filter by specialty on <a href="/find-doctors/">Find Doctors</a>.' },
+    { keys: ['appointment', 'book', 'schedule', 'slot'], answer: 'You can request an appointment from the Book Appointment page. Choose a doctor, visit mode, date, and time, then submit the form. <a href="/Trust-health/book-appointment/">Book an appointment</a>.' },
+    { keys: ['doctor', 'specialist', 'physician'], answer: 'The site lists cardiology, neurology, orthopedics, ENT, and general physicians. You can search doctors by name or filter by specialty on <a href="/Trust-health/find-doctors/">Find Doctors</a>.' },
     { keys: ['department', 'service', 'specialt'], answer: 'Health Trust currently presents primary care, cardiology, neurology, orthopedics, ENT, urgent care, and virtual care information.' },
-    { keys: ['emergency', 'urgent', '911', 'chest pain', 'severe'], answer: 'For sudden chest pain, severe symptoms, or an emergency, call 911 immediately or visit <a href="/emergency/">Emergency Care</a>. This chatbot cannot assess emergencies.' },
-    { keys: ['address', 'location', 'where', 'manhattan', 'brooklyn'], answer: 'The website lists Manhattan Medical Center at 300 Pasteur Dr, Suite 400, and also references Manhattan, Midtown, and Brooklyn care locations. See <a href="/about/">About Health Trust</a> for the current site information.' },
+    { keys: ['emergency', 'urgent', '911', 'chest pain', 'severe'], answer: 'For sudden chest pain, severe symptoms, or an emergency, call 911 immediately or visit <a href="/Trust-health/emergency/">Emergency Care</a>. This chatbot cannot assess emergencies.' },
+    { keys: ['address', 'location', 'where', 'manhattan', 'brooklyn'], answer: 'The website lists Manhattan Medical Center at 300 Pasteur Dr, Suite 400, and also references Manhattan, Midtown, and Brooklyn care locations. See <a href="/Trust-health/about/">About Health Trust</a> for the current site information.' },
     { keys: ['hour', 'open', 'time'], answer: 'The site lists office hours as Monday–Friday, 11 AM–2 PM. Emergency Care is presented as available 24/7. Please confirm current hours with the hospital before traveling.' },
     { keys: ['insurance', 'hsa', 'fsa'], answer: 'The Home page states that major insurance and HSA/FSA are accepted. Coverage can vary, so confirm eligibility with the hospital or your insurer.' },
-    { keys: ['virtual', 'telehealth', 'video'], answer: 'The site describes 24/7 video consultations and virtual nurse triage. Visit <a href="/ai-assistant/">AI Assistant</a> or <a href="/book-appointment/">Book Appointment</a> to continue.' },
-    { keys: ['health overview', 'record', 'prescription', 'lab result'], answer: 'Health Overview presents visit information, prescriptions, lab-related content, and care summaries. Open <a href="/health-overview/">Health Overview</a> for the page.' },
+    { keys: ['virtual', 'telehealth', 'video'], answer: 'The site describes 24/7 video consultations and virtual nurse triage. Visit <a href="/Trust-health/ai-assistant/">AI Assistant</a> or <a href="/Trust-health/book-appointment/">Book Appointment</a> to continue.' },
+    { keys: ['health overview', 'record', 'prescription', 'lab result'], answer: 'Health Overview presents visit information, prescriptions, lab-related content, and care summaries. Open <a href="/Trust-health/health-overview/">Health Overview</a> for the page.' },
     { keys: ['ai', 'assistant', 'symptom', 'medication', 'diagnos', 'medical advice'], answer: 'The AI Assistant is for preparing for visits and explaining records. It is not a diagnosis or emergency service. For severe symptoms call 911; for non-emergency concerns, speak with a qualified clinician.' },
     { keys: ['contact', 'callback', 'message', 'support'], answer: 'Use the contact section on the Home page to request a callback. The site describes insurance support, appointment confirmation, and a care-coordinator callback workflow.' },
-    { keys: ['about', 'health trust', 'docuverse'], answer: 'About describes Health Trust as a connected care network bringing primary care, cardiology, neurology, orthopedics, ENT, and urgent triage together. Read <a href="/about/">About Health Trust</a>.' }
+    { keys: ['about', 'health trust', 'docuverse'], answer: 'About describes Health Trust as a connected care network bringing primary care, cardiology, neurology, orthopedics, ENT, and urgent triage together. Read <a href="/Trust-health/about/">About Health Trust</a>.' }
   ];
 
   const style = document.createElement('style');
